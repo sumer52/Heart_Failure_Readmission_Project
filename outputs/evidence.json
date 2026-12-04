@@ -1,0 +1,348 @@
+{
+  "provenance": {
+    "dataset": "/vercel/sandbox/data/final_qa/Heart_Failure_Readmission_Project/dataset_12000_records.csv",
+    "rows": 12000,
+    "columns": 36,
+    "grain": "one patient record per row",
+    "random_state": 42,
+    "test_size": 0.2,
+    "split": "stratified",
+    "cv": "5-fold StratifiedKFold on training set",
+    "selection_metric": "mean CV ROC-AUC"
+  },
+  "inspection": {
+    "target": "Readmitted_30_Days",
+    "target_encoding": {
+      "0": "not readmitted within 30 days",
+      "1": "readmitted within 30 days"
+    },
+    "class_counts": {
+      "0": 8400,
+      "1": 3600
+    },
+    "class_percentages": {
+      "0": 70.0,
+      "1": 30.0
+    },
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "memory_bytes": 6187713,
+    "numeric_columns": [
+      "Age",
+      "BMI",
+      "Exercise_Frequency",
+      "Hypertension",
+      "Diabetes",
+      "Chronic_Kidney_Disease",
+      "Coronary_Artery_Disease",
+      "Previous_Stroke",
+      "Atrial_Fibrillation",
+      "Previous_HF_Admissions",
+      "Previous_Hospital_Admissions",
+      "NYHA_Class",
+      "Ejection_Fraction",
+      "Systolic_BP",
+      "Diastolic_BP",
+      "Heart_Rate",
+      "Oxygen_Saturation",
+      "Creatinine",
+      "Sodium",
+      "Potassium",
+      "Hemoglobin",
+      "Blood_Glucose",
+      "BNP",
+      "Length_of_Stay",
+      "ICU_Admission",
+      "Emergency_Admission",
+      "Beta_Blocker",
+      "ACE_ARB",
+      "Diuretic",
+      "SGLT2_Inhibitor",
+      "Readmitted_30_Days"
+    ],
+    "categorical_columns": [
+      "Patient_ID",
+      "Gender",
+      "Smoking_Status",
+      "Alcohol_Consumption",
+      "Heart_Failure_Type"
+    ],
+    "categorical_unique_values": {
+      "Gender": [
+        "Female",
+        "Male"
+      ],
+      "Smoking_Status": [
+        "No",
+        "Yes"
+      ],
+      "Alcohol_Consumption": [
+        "No",
+        "Yes"
+      ],
+      "Heart_Failure_Type": [
+        "HFmrEF",
+        "HFpEF",
+        "HFrEF"
+      ]
+    },
+    "constant_columns": [],
+    "near_constant_columns": [],
+    "highly_sparse_columns": [],
+    "range_violations": {
+      "Age": 0,
+      "BMI": 0,
+      "Exercise_Frequency": 0,
+      "Ejection_Fraction": 0,
+      "Systolic_BP": 0,
+      "Diastolic_BP": 0,
+      "Heart_Rate": 0,
+      "Oxygen_Saturation": 0,
+      "Creatinine": 0,
+      "Sodium": 0,
+      "Potassium": 0,
+      "Hemoglobin": 0,
+      "Blood_Glucose": 0,
+      "BNP": 0,
+      "Length_of_Stay": 0,
+      "Previous_HF_Admissions": 0,
+      "Previous_Hospital_Admissions": 0,
+      "NYHA_Class": 0
+    },
+    "top_abs_target_correlations": {
+      "Previous_Hospital_Admissions": 0.4901273583550386,
+      "Chronic_Kidney_Disease": 0.481679566506252,
+      "Previous_HF_Admissions": 0.4299393642964597,
+      "Length_of_Stay": 0.42389894312087123,
+      "BNP": 0.4132079425760868,
+      "Ejection_Fraction": -0.3545727148229101,
+      "Diabetes": 0.31330610873774084,
+      "ICU_Admission": 0.2550279299547223,
+      "Age": 0.2525232152631356,
+      "Emergency_Admission": 0.2251894333408597
+    }
+  },
+  "split": {
+    "train_rows": 9600,
+    "test_rows": 2400,
+    "train_class_counts": {
+      "0": 6720,
+      "1": 2880
+    },
+    "test_class_counts": {
+      "0": 1680,
+      "1": 720
+    }
+  },
+  "features": {
+    "excluded": [
+      "Patient_ID",
+      "Readmitted_30_Days"
+    ],
+    "numerical": [
+      "Age",
+      "BMI",
+      "Exercise_Frequency",
+      "Hypertension",
+      "Diabetes",
+      "Chronic_Kidney_Disease",
+      "Coronary_Artery_Disease",
+      "Previous_Stroke",
+      "Atrial_Fibrillation",
+      "Previous_HF_Admissions",
+      "Previous_Hospital_Admissions",
+      "NYHA_Class",
+      "Ejection_Fraction",
+      "Systolic_BP",
+      "Diastolic_BP",
+      "Heart_Rate",
+      "Oxygen_Saturation",
+      "Creatinine",
+      "Sodium",
+      "Potassium",
+      "Hemoglobin",
+      "Blood_Glucose",
+      "BNP",
+      "Length_of_Stay",
+      "ICU_Admission",
+      "Emergency_Admission",
+      "Beta_Blocker",
+      "ACE_ARB",
+      "Diuretic",
+      "SGLT2_Inhibitor"
+    ],
+    "categorical": [
+      "Gender",
+      "Smoking_Status",
+      "Alcohol_Consumption",
+      "Heart_Failure_Type"
+    ]
+  },
+  "cv_selection": {
+    "Logistic Regression": {
+      "Best_Params": {
+        "model__C": 10
+      },
+      "Best_CV_ROC_AUC": 0.952153087797619,
+      "CV_F1_at_Selected": 0.8134471346705328,
+      "CV_Recall_at_Selected": 0.7850694444444444,
+      "CV_Precision_at_Selected": 0.8443649508085164,
+      "CV_Accuracy_at_Selected": 0.8919791666666667
+    },
+    "KNN": {
+      "Best_Params": {
+        "model__n_neighbors": 21
+      },
+      "Best_CV_ROC_AUC": 0.9186619026951058,
+      "CV_F1_at_Selected": 0.6846187616527468,
+      "CV_Recall_at_Selected": 0.5621527777777777,
+      "CV_Precision_at_Selected": 0.8755664708869698,
+      "CV_Accuracy_at_Selected": 0.8446875
+    },
+    "Decision Tree": {
+      "Best_Params": {
+        "model__max_depth": 7,
+        "model__min_samples_leaf": 20,
+        "model__min_samples_split": 2
+      },
+      "Best_CV_ROC_AUC": 0.892276630704365,
+      "CV_F1_at_Selected": 0.7075441597452622,
+      "CV_Recall_at_Selected": 0.6597222222222221,
+      "CV_Precision_at_Selected": 0.7636119208001633,
+      "CV_Accuracy_at_Selected": 0.8364583333333334
+    }
+  },
+  "evaluation": {
+    "Logistic Regression": {
+      "Train Accuracy": 0.894375,
+      "Train Precision": 0.8463251670378619,
+      "Train Recall": 0.7916666666666666,
+      "Train F1": 0.8180839612486545,
+      "Train ROC-AUC": 0.953673580109127,
+      "Test Accuracy": 0.895,
+      "Test Precision": 0.8524096385542169,
+      "Test Recall": 0.7861111111111111,
+      "Test F1": 0.8179190751445087,
+      "Test ROC-AUC": 0.9561921296296296,
+      "Accuracy Gap": -0.0006249999999999867,
+      "Precision Gap": -0.00608447151635505,
+      "Recall Gap": 0.005555555555555536,
+      "F1 Gap": 0.0001648861041457783,
+      "ROC-AUC Gap": -0.0025185495205026776,
+      "Fit Diagnosis": "Reasonable generalization"
+    },
+    "KNN": {
+      "Train Accuracy": 0.8591666666666666,
+      "Train Precision": 0.8934088568486097,
+      "Train Recall": 0.6024305555555556,
+      "Train F1": 0.7196184155951887,
+      "Train ROC-AUC": 0.9425194020750661,
+      "Test Accuracy": 0.85,
+      "Test Precision": 0.871900826446281,
+      "Test Recall": 0.5861111111111111,
+      "Test F1": 0.7009966777408638,
+      "Test ROC-AUC": 0.9246184689153439,
+      "Accuracy Gap": 0.009166666666666656,
+      "Precision Gap": 0.021508030402328737,
+      "Recall Gap": 0.016319444444444442,
+      "F1 Gap": 0.01862173785432486,
+      "ROC-AUC Gap": 0.017900933159722188,
+      "Fit Diagnosis": "Reasonable generalization"
+    },
+    "Decision Tree": {
+      "Train Accuracy": 0.871875,
+      "Train Precision": 0.8323932312651088,
+      "Train Recall": 0.7173611111111111,
+      "Train F1": 0.7706079820962327,
+      "Train ROC-AUC": 0.9295564132771164,
+      "Test Accuracy": 0.8433333333333334,
+      "Test Precision": 0.7765273311897106,
+      "Test Recall": 0.6708333333333333,
+      "Test F1": 0.7198211624441133,
+      "Test ROC-AUC": 0.8980629960317461,
+      "Accuracy Gap": 0.028541666666666576,
+      "Precision Gap": 0.055865900075398156,
+      "Recall Gap": 0.046527777777777835,
+      "F1 Gap": 0.0507868196521194,
+      "ROC-AUC Gap": 0.03149341724537025,
+      "Fit Diagnosis": "Evidence of overfitting"
+    }
+  },
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        1582,
+        98
+      ],
+      [
+        154,
+        566
+      ]
+    ],
+    "KNN": [
+      [
+        1618,
+        62
+      ],
+      [
+        298,
+        422
+      ]
+    ],
+    "Decision Tree": [
+      [
+        1541,
+        139
+      ],
+      [
+        237,
+        483
+      ]
+    ]
+  },
+  "imbalance_extension": {
+    "cv_mean": {
+      "roc_auc": 0.952111751818783,
+      "f1": 0.8119297763096449,
+      "recall": 0.8774305555555557,
+      "precision": 0.7557098474827901,
+      "accuracy": 0.8780208333333335
+    },
+    "test": {
+      "Accuracy": 0.88125,
+      "Precision": 0.7649208282582217,
+      "Recall": 0.8722222222222222,
+      "F1": 0.8150551589876703,
+      "ROC-AUC": 0.9559895833333333,
+      "Confusion_Matrix": [
+        [
+          1487,
+          193
+        ],
+        [
+          92,
+          628
+        ]
+      ]
+    },
+    "train": {
+      "Accuracy": 0.8770833333333333,
+      "Precision": 0.7538829151732378,
+      "Recall": 0.8763888888888889,
+      "F1": 0.8105330764290302,
+      "ROC-AUC": 0.9537154327876983,
+      "Confusion_Matrix": [
+        [
+          5896,
+          824
+        ],
+        [
+          356,
+          2524
+        ]
+      ]
+    }
+  },
+  "diagnosis_rule": "Overfitting if max(train-test Accuracy/F1/ROC-AUC gap) >= 0.05 and train ROC-AUC >= 0.70; underfitting if train ROC-AUC < 0.65, train F1 < 0.55, and |AUC gap| < 0.05; otherwise reasonable generalization. This heuristic supports, not replaces, metric-by-metric interpretation."
+}

@@ -1,0 +1,37 @@
+Column,Decision,Reason
+Patient_ID,Remove,"Unique patient identifier (12,000 unique values); no clinical meaning and may encourage memorization."
+Age,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Gender,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+BMI,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Smoking_Status,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Alcohol_Consumption,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Exercise_Frequency,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Hypertension,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Diabetes,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Chronic_Kidney_Disease,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Coronary_Artery_Disease,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Previous_Stroke,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Atrial_Fibrillation,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Previous_HF_Admissions,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Previous_Hospital_Admissions,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Heart_Failure_Type,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+NYHA_Class,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Ejection_Fraction,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Systolic_BP,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Diastolic_BP,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Heart_Rate,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Oxygen_Saturation,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Creatinine,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Sodium,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Potassium,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Hemoglobin,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Blood_Glucose,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+BNP,Retain,Clinical/demographic/history measurement plausibly available at or before discharge; no direct future outcome encoding apparent from name or values.
+Length_of_Stay,Retain with timing caveat,Known by discharge and potentially useful for discharge-time prediction; not valid for predictions made earlier in the stay.
+ICU_Admission,Retain with timing caveat,Known by discharge and potentially useful for discharge-time prediction; not valid for predictions made earlier in the stay.
+Emergency_Admission,Retain with timing caveat,Known by discharge and potentially useful for discharge-time prediction; not valid for predictions made earlier in the stay.
+Beta_Blocker,Retain with definition caveat,Assumed to represent medication status available at discharge; data dictionary does not explicitly state timing.
+ACE_ARB,Retain with definition caveat,Assumed to represent medication status available at discharge; data dictionary does not explicitly state timing.
+Diuretic,Retain with definition caveat,Assumed to represent medication status available at discharge; data dictionary does not explicitly state timing.
+SGLT2_Inhibitor,Retain with definition caveat,Assumed to represent medication status available at discharge; data dictionary does not explicitly state timing.
+Readmitted_30_Days,Target (excluded from predictors),Outcome to predict; using it as a feature would be direct leakage.
