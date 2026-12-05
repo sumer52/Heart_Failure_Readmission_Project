@@ -1,0 +1,5 @@
+Feature,Mean_Absolute_SHAP,Mean_Signed_SHAP,Explanation_Sample_Size,Explainer,Output_Space
+Previous_Hospital_Admissions,0.7639849192575637,-0.08751622870885792,150,TreeExplainer,tree raw model output (often log-odds for binary models)
+Previous_HF_Admissions,0.37438644288024003,-0.022785991893286457,150,TreeExplainer,tree raw model output (often log-odds for binary models)
+Age,0.24575731338456877,0.023118973069452712,150,TreeExplainer,tree raw model output (often log-odds for binary models)
+Gender,0.02010786068145341,0.00039319134514662475,150,TreeExplainer,tree raw model output (often log-odds for binary models)

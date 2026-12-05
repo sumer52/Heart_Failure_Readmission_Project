@@ -1,0 +1,31 @@
+{
+  "rows": 12000,
+  "features": [
+    "Age",
+    "Gender",
+    "Previous_HF_Admissions",
+    "Previous_Hospital_Admissions"
+  ],
+  "train_rows": 9600,
+  "test_rows": 2400,
+  "split_strategy": "stratified_random_independent_rows",
+  "selected_model_by_training_cv": "CatBoost",
+  "best_cv_roc_auc": 0.8147853629298941,
+  "test_metrics": {
+    "Accuracy": 0.7720833333333333,
+    "Precision": 0.6821052631578948,
+    "Recall": 0.45,
+    "F1": 0.5422594142259414,
+    "ROC_AUC": 0.815375744047619,
+    "Average_Precision": 0.6641322867736217,
+    "Brier_Score": 0.15349899826122915,
+    "TN": 1529,
+    "FP": 151,
+    "FN": 396,
+    "TP": 324
+  },
+  "model_count_completed": 10,
+  "failed_models": {},
+  "experiment_id": "c13dd3af864af8fc",
+  "warning": "This benchmark uses only provisional name-based features. The split is internal, not temporal/external, and metrics are not clinically validated."
+}

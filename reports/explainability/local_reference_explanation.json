@@ -1,0 +1,29 @@
+{
+  "predicted_probability": 0.1658734127369488,
+  "risk_category": "not configured",
+  "decision_threshold": 0.5,
+  "threshold_class": 0,
+  "model_version": "research-0.1.0",
+  "explainer": "TreeExplainer",
+  "attribution_output_space": "tree raw model output (often log-odds for binary models)",
+  "most_influential_features": [
+    {
+      "feature": "Previous_Hospital_Admissions",
+      "signed_contribution": -0.4287428017880302
+    },
+    {
+      "feature": "Previous_HF_Admissions",
+      "signed_contribution": -0.255976307702731
+    },
+    {
+      "feature": "Age",
+      "signed_contribution": 0.07482472223273362
+    },
+    {
+      "feature": "Gender",
+      "signed_contribution": 0.017466142953344387
+    }
+  ],
+  "limitations": "Feature contributions describe this fitted model and reference sample; they do not establish causation, clinical relevance, or individual certainty. The model is not clinically validated.",
+  "input_profile_type": "Constructed marginal median/mode reference profile; not an observed patient."
+}

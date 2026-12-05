@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "model_version": "research-0.1.0",
+  "target": "Readmitted_30_Days",
+  "feature_names_in_order": [
+    "Age",
+    "Gender",
+    "Previous_HF_Admissions",
+    "Previous_Hospital_Admissions"
+  ],
+  "split_strategy": "stratified_random_independent_rows",
+  "training_reference_n": 9600,
+  "features": [
+    {
+      "name": "Age",
+      "kind": "numeric",
+      "input_type": "integer",
+      "minimum": 0,
+      "maximum": null,
+      "observed_min": 30.0,
+      "observed_max": 95.0,
+      "p01": 34.0,
+      "p99": 93.0,
+      "reference_value": 68,
+      "unit": null,
+      "note": "Non-negative type check only; empirical support is descriptive, not a clinical range."
+    },
+    {
+      "name": "Gender",
+      "kind": "categorical",
+      "allowed_values": [
+        "Female",
+        "Male"
+      ],
+      "reference_value": "Male",
+      "unit": null,
+      "note": "Categories inferred from the training partition; source semantics remain unverified."
+    },
+    {
+      "name": "Previous_HF_Admissions",
+      "kind": "numeric",
+      "input_type": "integer",
+      "minimum": 0,
+      "maximum": null,
+      "observed_min": 0.0,
+      "observed_max": 7.0,
+      "p01": 0.0,
+      "p99": 4.0,
+      "reference_value": 0,
+      "unit": null,
+      "note": "Non-negative type check only; empirical support is descriptive, not a clinical range."
+    },
+    {
+      "name": "Previous_Hospital_Admissions",
+      "kind": "numeric",
+      "input_type": "integer",
+      "minimum": 0,
+      "maximum": null,
+      "observed_min": 0.0,
+      "observed_max": 9.0,
+      "p01": 0.0,
+      "p99": 6.0,
+      "reference_value": 1,
+      "unit": null,
+      "note": "Non-negative type check only; empirical support is descriptive, not a clinical range."
+    }
+  ],
+  "warning": "The feature set is provisional and for research demonstration only. Numeric empirical support is not a clinical validity range; units and semantics are unknown."
+}

@@ -1,0 +1,16 @@
+{
+  "model": "CatBoost",
+  "model_version": "research-0.1.0",
+  "explainer": "TreeExplainer",
+  "explanation_sample_size": 150,
+  "features": [
+    "Age",
+    "Gender",
+    "Previous_HF_Admissions",
+    "Previous_Hospital_Admissions"
+  ],
+  "output_space": "tree raw model output (often log-odds for binary models)",
+  "permutation_importance_uses": "already consumed held-out set; exploratory only",
+  "stability": "completed",
+  "warning": "Importance is model association, not causation. Explanations depend on the model, background sample, provisional feature set, and supplied data."
+}

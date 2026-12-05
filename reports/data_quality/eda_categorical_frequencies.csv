@@ -1,0 +1,10 @@
+Feature,Level,Count,Percent
+Gender,Male,6941,57.84166666666667
+Gender,Female,5059,42.15833333333333
+Smoking_Status,No,8971,74.75833333333334
+Smoking_Status,Yes,3029,25.241666666666667
+Alcohol_Consumption,No,9610,80.08333333333333
+Alcohol_Consumption,Yes,2390,19.916666666666668
+Heart_Failure_Type,HFrEF,6679,55.65833333333333
+Heart_Failure_Type,HFmrEF,4044,33.7
+Heart_Failure_Type,HFpEF,1277,10.641666666666667

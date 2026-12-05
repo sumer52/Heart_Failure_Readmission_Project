@@ -1,0 +1,47 @@
+              Model  Train Accuracy  Train Precision  Train Recall  Train F1  Train ROC-AUC  Test Accuracy  Test Precision  Test Recall  Test F1  Test ROC-AUC  Accuracy Gap  Precision Gap  Recall Gap   F1 Gap  ROC-AUC Gap             Fit Diagnosis
+Logistic Regression        0.894375         0.846325      0.791667  0.818084       0.953674       0.895000        0.852410     0.786111 0.817919      0.956192     -0.000625      -0.006084    0.005556 0.000165    -0.002519 Reasonable generalization
+                KNN        0.859167         0.893409      0.602431  0.719618       0.942519       0.850000        0.871901     0.586111 0.700997      0.924618      0.009167       0.021508    0.016319 0.018622     0.017901 Reasonable generalization
+      Decision Tree        0.871875         0.832393      0.717361  0.770608       0.929556       0.843333        0.776527     0.670833 0.719821      0.898063      0.028542       0.055866    0.046528 0.050787     0.031493   Evidence of overfitting
+
+CV selections:
+{
+  "Logistic Regression": {
+    "Best_Params": {
+      "model__C": 10
+    },
+    "Best_CV_ROC_AUC": 0.952153087797619,
+    "CV_F1_at_Selected": 0.8134471346705328,
+    "CV_Recall_at_Selected": 0.7850694444444444,
+    "CV_Precision_at_Selected": 0.8443649508085164,
+    "CV_Accuracy_at_Selected": 0.8919791666666667
+  },
+  "KNN": {
+    "Best_Params": {
+      "model__n_neighbors": 21
+    },
+    "Best_CV_ROC_AUC": 0.9186619026951058,
+    "CV_F1_at_Selected": 0.6846187616527468,
+    "CV_Recall_at_Selected": 0.5621527777777777,
+    "CV_Precision_at_Selected": 0.8755664708869698,
+    "CV_Accuracy_at_Selected": 0.8446875
+  },
+  "Decision Tree": {
+    "Best_Params": {
+      "model__max_depth": 7,
+      "model__min_samples_leaf": 20,
+      "model__min_samples_split": 2
+    },
+    "Best_CV_ROC_AUC": 0.892276630704365,
+    "CV_F1_at_Selected": 0.7075441597452622,
+    "CV_Recall_at_Selected": 0.6597222222222221,
+    "CV_Precision_at_Selected": 0.7636119208001633,
+    "CV_Accuracy_at_Selected": 0.8364583333333334
+  }
+}
+
+Imbalance extension:
+                          Approach  Accuracy  Precision   Recall       F1  ROC-AUC
+      Baseline Logistic Regression   0.89500   0.852410 0.786111 0.817919 0.956192
+Class-weighted Logistic Regression   0.88125   0.764921 0.872222 0.815055 0.955990
+
+Analysis complete: /data/output

@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0.0",
+  "target": "Readmitted_30_Days",
+  "identifier": "Patient_ID",
+  "columns": [
+    {
+      "name": "Patient_ID",
+      "kind": "identifier",
+      "observed_dtype": "str",
+      "nullable_in_reference": false
+    },
+    {
+      "name": "Age",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Gender",
+      "kind": "categorical",
+      "observed_dtype": "str",
+      "nullable_in_reference": false,
+      "allowed_values": [
+        "Female",
+        "Male"
+      ]
+    },
+    {
+      "name": "BMI",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Smoking_Status",
+      "kind": "categorical",
+      "observed_dtype": "str",
+      "nullable_in_reference": false,
+      "allowed_values": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Alcohol_Consumption",
+      "kind": "categorical",
+      "observed_dtype": "str",
+      "nullable_in_reference": false,
+      "allowed_values": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Exercise_Frequency",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Hypertension",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Diabetes",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Chronic_Kidney_Disease",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Coronary_Artery_Disease",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Previous_Stroke",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Atrial_Fibrillation",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Previous_HF_Admissions",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Previous_Hospital_Admissions",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Heart_Failure_Type",
+      "kind": "categorical",
+      "observed_dtype": "str",
+      "nullable_in_reference": false,
+      "allowed_values": [
+        "HFmrEF",
+        "HFpEF",
+        "HFrEF"
+      ]
+    },
+    {
+      "name": "NYHA_Class",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Ejection_Fraction",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Systolic_BP",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Diastolic_BP",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Heart_Rate",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Oxygen_Saturation",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Creatinine",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Sodium",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Potassium",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Hemoglobin",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Blood_Glucose",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "BNP",
+      "kind": "numeric",
+      "observed_dtype": "float64",
+      "nullable_in_reference": false,
+      "integer_like": false
+    },
+    {
+      "name": "Length_of_Stay",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "ICU_Admission",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Emergency_Admission",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Beta_Blocker",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "ACE_ARB",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Diuretic",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "SGLT2_Inhibitor",
+      "kind": "numeric",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "integer_like": true
+    },
+    {
+      "name": "Readmitted_30_Days",
+      "kind": "target",
+      "observed_dtype": "int64",
+      "nullable_in_reference": false,
+      "allowed_values": [
+        0,
+        1
+      ],
+      "integer_like": true
+    }
+  ],
+  "target_values": [
+    0,
+    1
+  ],
+  "schema_source": "Inferred from the supplied reference CSV; review before reuse."
+}

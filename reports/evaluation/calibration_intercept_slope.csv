@@ -1,0 +1,3 @@
+Method,Calibration_Intercept,Calibration_Slope,Ideal_Intercept,Ideal_Slope
+sigmoid,-0.03373576671875967,0.9728383881273509,0.0,1.0
+isotonic,-0.0669441444702308,0.9358387462106131,0.0,1.0

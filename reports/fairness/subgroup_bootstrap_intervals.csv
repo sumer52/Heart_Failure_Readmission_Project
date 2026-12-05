@@ -1,0 +1,37 @@
+Grouping,Group,Metric,CI_Lower_2_5,CI_Upper_97_5,Valid_Replicates,Bootstrap
+Gender,Female,Recall,0.3865814696485623,0.4984025559105431,500,stratified_row_bootstrap
+Gender,Female,False_Negative_Rate,0.5015974440894568,0.6134185303514377,500,stratified_row_bootstrap
+Gender,Female,False_Positive_Rate,0.07142857142857142,0.11285714285714285,500,stratified_row_bootstrap
+Gender,Female,Precision,0.6232501462273348,0.7403684017595307,500,stratified_row_bootstrap
+Gender,Female,Brier_Score,0.14758741254012686,0.16723635424275737,500,stratified_row_bootstrap
+Gender,Female,Calibration_Gap_MeanPredMinusObserved,-0.018445525710156657,0.006078038519164891,500,stratified_row_bootstrap
+Gender,Male,Recall,0.45454545454545453,0.5528255528255528,500,stratified_row_bootstrap
+Gender,Male,False_Negative_Rate,0.44717444717444715,0.5454545454545454,500,stratified_row_bootstrap
+Gender,Male,False_Positive_Rate,0.08775510204081632,0.12502551020408162,500,stratified_row_bootstrap
+Gender,Male,Precision,0.616351839928681,0.7082211662509675,500,stratified_row_bootstrap
+Gender,Male,Brier_Score,0.1424115717930298,0.16187320886842396,500,stratified_row_bootstrap
+Gender,Male,Calibration_Gap_MeanPredMinusObserved,-4.62657026544914e-06,0.020663212714233246,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 1,Recall,0.13793103448275862,0.27586206896551724,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 1,False_Negative_Rate,0.7241379310344828,0.8620689655172413,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 1,False_Positive_Rate,0.005545286506469501,0.025878003696857672,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 1,Precision,0.6,0.875,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 1,Brier_Score,0.10618063569282195,0.12337855434114338,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 1,Calibration_Gap_MeanPredMinusObserved,-0.02765204667614072,-0.006093682146548651,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 2,Recall,0.27133620689655175,0.4396551724137931,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 2,False_Negative_Rate,0.5603448275862069,0.7286637931034481,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 2,False_Positive_Rate,0.037694013303769404,0.07982261640798226,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 2,Precision,0.5070379193964661,0.722454637096774,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 2,Brier_Score,0.11922301055214657,0.14168395588431854,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 2,Calibration_Gap_MeanPredMinusObserved,0.024795111806795087,0.04941763705374048,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 3,Recall,0.39732142857142855,0.5246651785714285,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 3,False_Negative_Rate,0.4753348214285714,0.6026785714285714,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 3,False_Positive_Rate,0.0979381443298969,0.15979381443298968,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 3,Precision,0.6166122141241518,0.7412435456110155,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 3,Brier_Score,0.16787071239118942,0.19791907263156544,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 3,Calibration_Gap_MeanPredMinusObserved,-0.025313801418957504,0.006480213770582303,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 4,Recall,0.6022727272727273,0.7159090909090909,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 4,False_Negative_Rate,0.2840909090909091,0.3977272727272727,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 4,False_Positive_Rate,0.23333333333333334,0.33666666666666667,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 4,Precision,0.62807123714014,0.7156599650349651,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 4,Brier_Score,0.177847485482489,0.21014510371526346,500,stratified_row_bootstrap
+Age_quantiles_from_training,Age band 4,Calibration_Gap_MeanPredMinusObserved,-0.00840295834985206,0.027986206193157864,500,stratified_row_bootstrap

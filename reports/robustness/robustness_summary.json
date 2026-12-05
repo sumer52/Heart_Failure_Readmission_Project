@@ -1,0 +1,49 @@
+{
+  "split_strategy": "stratified_random_independent_rows",
+  "subgroup_count": 6,
+  "fairness_status": "descriptive subgroup evaluation completed; no fairness certification",
+  "missingness_scenarios": [
+    {
+      "Scenario": "Baseline",
+      "ROC_AUC": 0.8143262235449736,
+      "Brier_Score": 0.15413213309724608,
+      "Recall": 0.475
+    },
+    {
+      "Scenario": "Hypothetical MCAR 5% cells",
+      "ROC_AUC": 0.8061524470899469,
+      "Brier_Score": 0.15660801907508204,
+      "Recall": 0.44722222222222224
+    },
+    {
+      "Scenario": "Hypothetical MCAR 10% cells",
+      "ROC_AUC": 0.8022416501322752,
+      "Brier_Score": 0.15940282126341615,
+      "Recall": 0.4083333333333333
+    },
+    {
+      "Scenario": "Hypothetical MCAR 20% cells",
+      "ROC_AUC": 0.7780704365079364,
+      "Brier_Score": 0.16848442630722352,
+      "Recall": 0.3458333333333333
+    }
+  ],
+  "distribution_shift_fields": 4,
+  "ood_support_warnings": [
+    "Age: 48 value(s) outside empirical training 1st\u201399th percentile range.",
+    "Previous_HF_Admissions: 8 value(s) outside empirical training 1st\u201399th percentile range.",
+    "Previous_Hospital_Admissions: 6 value(s) outside empirical training 1st\u201399th percentile range."
+  ],
+  "bootstrap_uncertainty": {
+    "method": "training bootstrap ensemble of uncalibrated base model",
+    "ensemble_size": 20,
+    "sampling": "stratified row bootstrap",
+    "mean_test_probability_std_across_cases": 0.01971493526308939,
+    "median_test_probability_std_across_cases": 0.017060601934839364,
+    "p95_test_probability_std_across_cases": 0.042196956102767046,
+    "mean_95_percent_interval_width": 0.06569546186598609,
+    "fraction_intervals_crossing_0_50": 0.07875,
+    "warning": "Bootstrap spread is model/training-sample uncertainty, not a calibrated probability interval or an individual clinical certainty measure."
+  },
+  "limitations": "Random holdout comparisons are internal only. MCAR masking is hypothetical; real missingness mechanisms and deployment drift are unknown. Bootstrap spread is not a calibrated probability interval."
+}

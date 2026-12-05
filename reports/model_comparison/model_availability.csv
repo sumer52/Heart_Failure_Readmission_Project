@@ -1,0 +1,11 @@
+Model,Status
+Logistic Regression,available
+KNN,available
+Decision Tree,available
+Random Forest,available
+XGBoost,available
+LightGBM,available
+CatBoost,available
+HistGradientBoosting,available
+Logistic Regression + SMOTENC,available
+Logistic Regression (class-weighted),available

@@ -1,0 +1,5 @@
+Feature,Native_Importance,Transformed_Columns
+Age,17.75048838536074,Age
+Gender,2.42828950765123,Gender_Female;Gender_Male
+Previous_HF_Admissions,17.132009912730755,Previous_HF_Admissions
+Previous_Hospital_Admissions,62.68921219425727,Previous_Hospital_Admissions

@@ -1,0 +1,11 @@
+FINAL QA PASSED
+- ZIP archive integrity: no compression errors.
+- Dataset: 12,000 rows x 36 columns; target counts 8,400/3,600 verified.
+- Python source: syntax check passed and full pipeline rerun completed with zero stderr bytes.
+- Reproducibility: rerun metrics matched every packaged train/test metric exactly.
+- Notebook: clean source notebook executed 16/16 code cells with zero error outputs.
+- Reports: self-contained HTML has six embedded charts and no local figure dependencies.
+- PDF: 14 pages, all charts/tables visible, and browser date/local-path headers and footers removed.
+- Data artifacts: every CSV and JSON file parsed successfully; comparison table matches model_evaluation.csv.
+- Figures: all expected chart and confusion-matrix HTML files are present.
+- Integrity manifest regenerated after all repairs and verified successfully.

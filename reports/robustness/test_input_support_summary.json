@@ -1,0 +1,40 @@
+{
+  "status": "warning",
+  "row_count": 2400,
+  "fields": [
+    {
+      "feature": "Age",
+      "missing_count": 0,
+      "outside_empirical_p01_p99_count": 48,
+      "unknown_category_count": 0,
+      "invalid_numeric_count": 0
+    },
+    {
+      "feature": "Gender",
+      "missing_count": 0,
+      "outside_empirical_p01_p99_count": 0,
+      "unknown_category_count": 0,
+      "invalid_numeric_count": 0
+    },
+    {
+      "feature": "Previous_HF_Admissions",
+      "missing_count": 0,
+      "outside_empirical_p01_p99_count": 8,
+      "unknown_category_count": 0,
+      "invalid_numeric_count": 0
+    },
+    {
+      "feature": "Previous_Hospital_Admissions",
+      "missing_count": 0,
+      "outside_empirical_p01_p99_count": 6,
+      "unknown_category_count": 0,
+      "invalid_numeric_count": 0
+    }
+  ],
+  "warnings": [
+    "Age: 48 value(s) outside empirical training 1st\u201399th percentile range.",
+    "Previous_HF_Admissions: 8 value(s) outside empirical training 1st\u201399th percentile range.",
+    "Previous_Hospital_Admissions: 6 value(s) outside empirical training 1st\u201399th percentile range."
+  ],
+  "scope": "Empirical support check only; not clinical validation."
+}

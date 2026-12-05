@@ -1,0 +1,6 @@
+{
+  "source": "calibrated model evaluated on the predeclared 20% internal holdout; no threshold/model selection performed here",
+  "n_test": 2400,
+  "split_strategy": "stratified_random_independent_rows",
+  "model_version": "research-0.1.0"
+}

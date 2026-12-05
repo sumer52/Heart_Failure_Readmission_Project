@@ -1,0 +1,12 @@
+{
+  "random_state": 42,
+  "test_fraction": 0.2,
+  "cv_folds": 5,
+  "selection_metric": "mean training-only CV ROC-AUC",
+  "default_optuna_trials_per_model": 10,
+  "optuna_parallel_jobs": 1,
+  "decision_threshold_for_initial_error_analysis": 0.5,
+  "bootstrap_replicates": 500,
+  "feature_eligibility_source": "reports/data_quality/feature_eligibility.csv",
+  "warning": "Only use provisional candidates after source timing review; no threshold is clinically approved."
+}

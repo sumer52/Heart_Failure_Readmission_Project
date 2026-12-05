@@ -1,0 +1,73 @@
+stages:
+  data_audit:
+    cmd: python -m src.data.audit --data dataset_12000_records.csv --schema configs/data_schema.json --output-dir reports/data_quality --isolation-forest
+    deps:
+      - dataset_12000_records.csv
+      - configs/data_schema.json
+      - src/data/audit.py
+      - src/data/validation.py
+      - src/data/preprocessing.py
+    outs:
+      - reports/data_quality
+  benchmark:
+    cmd: python -m src.models.benchmark --data dataset_12000_records.csv --schema configs/data_schema.json --eligibility reports/data_quality/feature_eligibility.csv --output-dir reports/model_comparison --model-dir models --experiment-root outputs/experiments --config configs/model_config.json
+    deps:
+      - dataset_12000_records.csv
+      - configs/data_schema.json
+      - configs/model_config.json
+      - reports/data_quality/feature_eligibility.csv
+      - src/models/benchmark.py
+      - src/models/splitting.py
+      - src/data/preprocessing.py
+    params:
+      - configs/model_config.json:
+          - random_state
+          - test_fraction
+          - cv_folds
+          - default_optuna_trials_per_model
+          - bootstrap_replicates
+    outs:
+      - reports/model_comparison
+      - outputs/experiments
+      - models/selected_model.joblib
+      - models/model_metadata.json
+  calibration:
+    cmd: python -m src.pipeline --phase evaluate
+    deps:
+      - dataset_12000_records.csv
+      - models/selected_model.joblib
+      - models/model_metadata.json
+      - src/evaluation/calibration.py
+      - src/evaluation/curves.py
+      - src/models/splitting.py
+      - src/pipeline.py
+    outs:
+      - reports/evaluation
+      - models/calibrated_selected_model.joblib
+      - models/calibrated_model_metadata.json
+  explainability:
+    cmd: python -m src.explainability.run_explainability --root .
+    deps:
+      - dataset_12000_records.csv
+      - models/selected_model.joblib
+      - models/model_metadata.json
+      - src/explainability
+      - src/models/splitting.py
+      - configs/data_schema.json
+    outs:
+      - reports/explainability
+  robustness:
+    cmd: python -m src.pipeline --phase robustness
+    deps:
+      - dataset_12000_records.csv
+      - models/calibrated_selected_model.joblib
+      - models/calibrated_model_metadata.json
+      - src/robustness
+      - src/evaluation/calibration.py
+      - src/pipeline.py
+      - src/models/splitting.py
+      - configs/data_schema.json
+    outs:
+      - reports/fairness
+      - reports/robustness
+      - docs/model_card.md

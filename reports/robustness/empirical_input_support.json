@@ -1,0 +1,33 @@
+{
+  "features": {
+    "Age": {
+      "kind": "numeric",
+      "p01": 34.0,
+      "p99": 93.0,
+      "min": 30.0,
+      "max": 95.0
+    },
+    "Gender": {
+      "kind": "categorical",
+      "known_categories": [
+        "Female",
+        "Male"
+      ]
+    },
+    "Previous_HF_Admissions": {
+      "kind": "numeric",
+      "p01": 0.0,
+      "p99": 4.0,
+      "min": 0.0,
+      "max": 7.0
+    },
+    "Previous_Hospital_Admissions": {
+      "kind": "numeric",
+      "p01": 0.0,
+      "p99": 6.0,
+      "min": 0.0,
+      "max": 9.0
+    }
+  },
+  "warning": "Empirical training support only; not a clinical range or validation rule."
+}

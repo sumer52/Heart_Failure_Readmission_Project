@@ -1,0 +1,8 @@
+{
+  "threshold": 0.5,
+  "false_positives": 151,
+  "false_negatives": 396,
+  "true_positives": 324,
+  "true_negatives": 1529,
+  "interpretation": "Descriptive holdout errors only. Group breakdowns are exploratory, not a fairness certification or causal analysis."
+}

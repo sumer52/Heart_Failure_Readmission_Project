@@ -1,0 +1,32 @@
+Feature,Q1,Q3,IQR,Lower_Fence,Upper_Fence,Flagged_Count,Flagged_Percent,Applicability,Action
+Age,60.0,77.0,17.0,34.5,102.5,146,1.2166666666666666,screened_numeric,Flag only; do not automatically remove or winsorize.
+BMI,24.299962624704293,31.246771637569942,6.94680901286565,13.879749105405818,41.66698515686842,35,0.2916666666666667,screened_numeric,Flag only; do not automatically remove or winsorize.
+Exercise_Frequency,0.0,2.0,2.0,-3.0,5.0,0,0.0,screened_numeric,Flag only; do not automatically remove or winsorize.
+Hypertension,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Diabetes,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Chronic_Kidney_Disease,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Coronary_Artery_Disease,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Previous_Stroke,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Atrial_Fibrillation,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Previous_HF_Admissions,0.0,1.0,1.0,-1.5,2.5,491,4.091666666666667,screened_numeric,Flag only; do not automatically remove or winsorize.
+Previous_Hospital_Admissions,1.0,2.0,1.0,-0.5,3.5,1231,10.258333333333333,screened_numeric,Flag only; do not automatically remove or winsorize.
+NYHA_Class,1.0,3.0,2.0,-2.0,6.0,0,0.0,screened_numeric,Flag only; do not automatically remove or winsorize.
+Ejection_Fraction,32.67529854210484,44.72888374618791,12.05358520408307,14.594920735980235,62.80926155231252,113,0.9416666666666667,screened_numeric,Flag only; do not automatically remove or winsorize.
+Systolic_BP,111.78951285794344,137.28862082300265,25.49910796505921,73.54085091035462,175.53728277059145,50,0.4166666666666667,screened_numeric,Flag only; do not automatically remove or winsorize.
+Diastolic_BP,69.75818930372259,86.2504754648619,16.49228616113932,45.01976006201361,110.98890470657088,38,0.31666666666666665,screened_numeric,Flag only; do not automatically remove or winsorize.
+Heart_Rate,75.28433709407123,92.24225529713743,16.9579182030662,49.847459789471934,117.67913260173674,38,0.31666666666666665,screened_numeric,Flag only; do not automatically remove or winsorize.
+Oxygen_Saturation,92.47981909683706,96.06187411005017,3.5820550132131075,87.1067365770174,101.43495662986983,46,0.3833333333333333,screened_numeric,Flag only; do not automatically remove or winsorize.
+Creatinine,0.5,2.411102104864781,1.911102104864781,-2.366653157297171,5.277755262161952,904,7.533333333333333,screened_numeric,Flag only; do not automatically remove or winsorize.
+Sodium,136.07939480907868,140.8765837127357,4.79718890365703,128.88361145359312,148.07236706822124,93,0.775,screened_numeric,Flag only; do not automatically remove or winsorize.
+Potassium,3.9493530551699543,4.658112678743356,0.7087596235734015,2.886213619809852,5.721252114103458,84,0.7000000000000001,screened_numeric,Flag only; do not automatically remove or winsorize.
+Hemoglobin,10.85864002694532,13.52533765345861,2.6666976265132902,6.858593587175385,17.525384093228546,22,0.18333333333333332,screened_numeric,Flag only; do not automatically remove or winsorize.
+Blood_Glucose,92.60940302589536,139.82576461070767,47.216361584812304,21.78486064867691,210.65030698792611,60,0.5,screened_numeric,Flag only; do not automatically remove or winsorize.
+BNP,84.81800834631606,248.26402079243138,163.44601244611533,-160.35101032285695,493.4330394616044,843,7.025,screened_numeric,Flag only; do not automatically remove or winsorize.
+Length_of_Stay,3.0,11.0,8.0,-9.0,23.0,458,3.816666666666667,screened_numeric,Flag only; do not automatically remove or winsorize.
+ICU_Admission,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Emergency_Admission,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Beta_Blocker,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+ACE_ARB,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Diuretic,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+SGLT2_Inhibitor,,,,,,0,0.0,not_applicable_binary_or_constant,IQR is not meaningful for binary/constant fields; not screened.
+Readmitted_30_Days,,,,,,0,0.0,not_applicable_target,Target is not screened as a predictor outlier.

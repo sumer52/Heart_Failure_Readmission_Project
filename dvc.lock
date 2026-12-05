@@ -1,0 +1,33 @@
+schema: '2.0'
+stages:
+  data_audit:
+    cmd: python -m src.data.audit --data dataset_12000_records.csv --schema 
+      configs/data_schema.json --output-dir reports/data_quality 
+      --isolation-forest
+    deps:
+    - path: configs/data_schema.json
+      hash: md5
+      md5: b9f2a7489fd0d7cdc007b3330bf58a17
+      size: 6497
+    - path: dataset_12000_records.csv
+      hash: md5
+      md5: 4b35e03b43f815e26051d09606512b95
+      size: 3358758
+    - path: src/data/audit.py
+      hash: md5
+      md5: b96c90377a7bcc71202d14453de8f652
+      size: 27066
+    - path: src/data/preprocessing.py
+      hash: md5
+      md5: 09d1dcf83813d910f1f752146275f789
+      size: 2150
+    - path: src/data/validation.py
+      hash: md5
+      md5: c7305ca58769895880118271804c8d47
+      size: 7987
+    outs:
+    - path: reports/data_quality
+      hash: md5
+      md5: ed026ac33c578ce7a86a38d4811bdf05.dir
+      size: 283697
+      nfiles: 17

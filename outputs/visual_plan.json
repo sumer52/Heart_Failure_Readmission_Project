@@ -1,0 +1,58 @@
+[
+  {
+    "chart": "target_distribution",
+    "question": "How imbalanced is the target?",
+    "measures": "Class counts and shares",
+    "finding": "Class 1 is 30% (3,600/12,000).",
+    "disposition": "chart",
+    "reason": "Required magnitude comparison."
+  },
+  {
+    "chart": "metric_comparison",
+    "question": "Which model performs best on the final test set?",
+    "measures": "Five required metrics",
+    "finding": "Logistic Regression leads all five metrics.",
+    "disposition": "chart",
+    "reason": "Required cross-model comparison."
+  },
+  {
+    "chart": "train_test_comparison",
+    "question": "How large is the accuracy generalization gap?",
+    "measures": "Train/test accuracy",
+    "finding": "Decision Tree has the largest accuracy gap.",
+    "disposition": "chart",
+    "reason": "Required generalization visual; the all-metric gap table preserves precision, recall, F1, and ROC-AUC."
+  },
+  {
+    "chart": "roc_comparison",
+    "question": "How do models discriminate across thresholds?",
+    "measures": "Interpolated TPR on common FPR grid; AUC",
+    "finding": "Logistic Regression has highest AUC.",
+    "disposition": "chart",
+    "reason": "Required ROC comparison."
+  },
+  {
+    "chart": "hyperparameter_experiments",
+    "question": "How were parameters selected?",
+    "measures": "Mean five-fold CV ROC-AUC",
+    "finding": "C=10, k=21, tree depth=7 configuration selected.",
+    "disposition": "chart",
+    "reason": "Required controlled experiments."
+  },
+  {
+    "chart": "imbalance_extension",
+    "question": "What changes with class weighting?",
+    "measures": "Precision, recall, F1, AUC",
+    "finding": "Recall rises while precision falls.",
+    "disposition": "chart",
+    "reason": "Extension trade-off."
+  },
+  {
+    "chart": "confusion_matrices",
+    "question": "What errors does each model make?",
+    "measures": "TN, FP, FN, TP",
+    "finding": "Logistic Regression has the fewest FN among baseline models.",
+    "disposition": "table",
+    "reason": "A 2x2 confusion matrix is unsupported by canonical chart forms; visible styled tables preserve matrix geometry."
+  }
+]

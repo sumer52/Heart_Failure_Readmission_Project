@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "duplicate_identifier_rows": 0,
+    "exact_duplicate_rows": 0,
+    "expected_column_count": 36,
+    "identifier": "Patient_ID",
+    "missing_columns": [],
+    "observed_column_count": 36,
+    "row_count": 12000,
+    "target": "Readmitted_30_Days",
+    "target_counts": {
+      "0": 8400,
+      "1": 3600
+    },
+    "target_missing": 0,
+    "target_values_observed": [
+      0,
+      1
+    ],
+    "unique_identifiers": 12000,
+    "unrecognized_columns": []
+  },
+  "errors": [],
+  "is_valid": true,
+  "warnings": []
+}

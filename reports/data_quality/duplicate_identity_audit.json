@@ -1,0 +1,10 @@
+{
+  "encounter_identifier_present": false,
+  "exact_duplicate_rows": 0,
+  "identifier_column": "Patient_ID",
+  "interpretation": "Unique patient IDs were observed; no encounter key or time column was found. This supports no repeated-ID evidence in this file, but does not independently verify the source record grain.",
+  "repeated_identifier_rows": 0,
+  "rows": 12000,
+  "timestamp_columns_present": [],
+  "unique_identifiers": 12000
+}

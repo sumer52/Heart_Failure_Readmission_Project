@@ -1,0 +1,53 @@
+services:
+  api:
+    build: .
+    command: ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      HF_PROJECT_ROOT: /app
+      HF_MODEL_PATH: /app/models/calibrated_selected_model.joblib
+      HF_MODEL_METADATA_PATH: /app/models/calibrated_model_metadata.json
+      HF_INFERENCE_SCHEMA_PATH: /app/configs/inference_schema.json
+      HF_CORS_ORIGINS: http://localhost:8501,http://127.0.0.1:8501
+      HF_RATE_LIMIT_PER_MINUTE: "120"
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./models:/app/models:ro
+      - ./configs:/app/configs:ro
+      - ./reports:/app/reports:ro
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    init: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; assert json.load(urllib.request.urlopen('http://127.0.0.1:8000/health'))['model_loaded']"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "app/streamlit_app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true", "--browser.gatherUsageStats=false"]
+    environment:
+      HF_PROJECT_ROOT: /app
+      HF_MODEL_PATH: /app/models/calibrated_selected_model.joblib
+      HF_MODEL_METADATA_PATH: /app/models/calibrated_model_metadata.json
+      HF_INFERENCE_SCHEMA_PATH: /app/configs/inference_schema.json
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+    ports:
+      - "127.0.0.1:8501:8501"
+    volumes:
+      - ./models:/app/models:ro
+      - ./configs:/app/configs:ro
+      - ./reports:/app/reports:ro
+    read_only: true
+    tmpfs:
+      - /tmp:size=128m,noexec,nosuid
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    init: true
+    depends_on:
+      api:
+        condition: service_healthy

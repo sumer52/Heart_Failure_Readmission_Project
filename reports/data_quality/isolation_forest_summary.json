@@ -1,0 +1,10 @@
+{
+  "contamination": "auto",
+  "flagged_rows": 5449,
+  "method": "IsolationForest",
+  "numeric_feature_count": 30,
+  "random_state": 42,
+  "status": "exploratory_completed",
+  "total_rows": 12000,
+  "warning": "Flags are exploratory; no record is removed or labeled clinically abnormal."
+}

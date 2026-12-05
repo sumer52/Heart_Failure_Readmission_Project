@@ -1,0 +1,11 @@
+Model,Trial,State,CV_ROC_AUC,CV_Std,Params_JSON
+Logistic Regression,0,COMPLETE,0.8120226986193784,0.013054381468665846,"{""C"": 0.0745934328572655}"
+KNN,0,COMPLETE,0.790445576016865,0.013120571165491774,"{""n_neighbors"": 15, ""p"": 1, ""weights"": ""uniform""}"
+Decision Tree,0,COMPLETE,0.8075337404927249,0.011313869112928285,"{""criterion"": ""entropy"", ""max_depth"": 5, ""min_samples_leaf"": 4, ""min_samples_split"": 18}"
+Random Forest,0,COMPLETE,0.7903247974537037,0.012479384061254208,"{""class_weight"": ""balanced"", ""max_depth"": null, ""max_features"": ""log2"", ""min_samples_leaf"": 4, ""n_estimators"": 200}"
+XGBoost,0,COMPLETE,0.8068019644923942,0.011814945352609735,"{""colsample_bytree"": 0.7468055921327309, ""learning_rate"": 0.10790061933340454, ""max_depth"": 6, ""min_child_weight"": 2.403950683025824, ""n_estimators"": 200, ""subsample"": 0.8795975452591109}"
+LightGBM,0,COMPLETE,0.8051347036210318,0.012423062593918689,"{""learning_rate"": 0.10790061933340454, ""max_depth"": 6, ""min_child_samples"": 14, ""n_estimators"": 200, ""num_leaves"": 31, ""subsample"": 0.7467983561008608}"
+CatBoost,0,COMPLETE,0.8087992673197751,0.013461455367776048,"{""depth"": 8, ""iterations"": 200, ""l2_leaf_reg"": 6.387926357773329, ""learning_rate"": 0.10790061933340454}"
+HistGradientBoosting,0,COMPLETE,0.808165535094246,0.013566005712702184,"{""l2_regularization"": 0.015509913987594319, ""learning_rate"": 0.047377279007281566, ""max_iter"": 300, ""max_leaf_nodes"": 23}"
+Logistic Regression (class-weighted),0,COMPLETE,0.8121337890625,0.0129713223490745,"{""C"": 0.0745934328572655}"
+Logistic Regression + SMOTENC,0,COMPLETE,0.8115277002728174,0.012473676413128677,"{""C"": 0.0745934328572655}"

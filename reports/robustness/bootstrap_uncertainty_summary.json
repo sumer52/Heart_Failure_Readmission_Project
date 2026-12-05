@@ -1,0 +1,11 @@
+{
+  "method": "training bootstrap ensemble of uncalibrated base model",
+  "ensemble_size": 20,
+  "sampling": "stratified row bootstrap",
+  "mean_test_probability_std_across_cases": 0.01971493526308939,
+  "median_test_probability_std_across_cases": 0.017060601934839364,
+  "p95_test_probability_std_across_cases": 0.042196956102767046,
+  "mean_95_percent_interval_width": 0.06569546186598609,
+  "fraction_intervals_crossing_0_50": 0.07875,
+  "warning": "Bootstrap spread is model/training-sample uncertainty, not a calibrated probability interval or an individual clinical certainty measure."
+}

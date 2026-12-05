@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "runs": 3,
+  "seed_start": 42,
+  "pairwise_rank_correlations": [
+    {
+      "Seed_A": 42,
+      "Seed_B": 43,
+      "Spearman_Rank_Correlation": 1.0
+    },
+    {
+      "Seed_A": 42,
+      "Seed_B": 44,
+      "Spearman_Rank_Correlation": 1.0
+    },
+    {
+      "Seed_A": 43,
+      "Seed_B": 44,
+      "Spearman_Rank_Correlation": 1.0
+    }
+  ],
+  "warning": "Rank stability across repeated fits is exploratory and not evidence of causal or clinical validity."
+}

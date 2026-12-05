@@ -1,0 +1,13 @@
+{
+  "calibration_method_selected_by_training_oof_brier": "isotonic",
+  "lower_boundary": 0.14190093708165996,
+  "upper_boundary": 0.3781163434903047,
+  "derivation": "Tertiles of cross-fitted calibrated training probabilities.",
+  "category_names": [
+    "Lower predicted risk",
+    "Intermediate predicted risk",
+    "Higher predicted risk"
+  ],
+  "clinical_approval": false,
+  "warning": "Research quantiles only; do not use as clinical risk categories."
+}
