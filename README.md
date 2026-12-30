@@ -1,12 +1,20 @@
 # Heart Failure 30-Day Readmission Prediction
 
-## Portfolio overview and current scope
+A reproducible educational ML study of 30-day heart-failure readmission prediction, with model comparison, interpretable outputs, an API and a research dashboard.
 
 [Project case study](https://sumer-ai-engineering-lab.vercel.app/projects/heart/) · [Developer portfolio](https://sumer-ai-engineering-lab.vercel.app/)
 
-**Documented stack:** Python, scikit-learn, CatBoost, FastAPI, Streamlit, DVC, MLflow.
+## Project snapshot
 
-**Status:** Research only; no verified active model artifact in the public dashboard audit. Never use for clinical decisions. This documentation refresh does not constitute a new deployment or fresh end-to-end validation.
+| Area | Overview |
+| --- | --- |
+| **Engineering focus** | Leakage-aware feature eligibility, model selection, calibration, robustness checks, explainability and experiment tracking. |
+| **Technology stack** | Python, scikit-learn, CatBoost, FastAPI, Streamlit, DVC, MLflow. |
+| **Current scope** | Research only. The dataset provenance and clinical validity are not established; no real-world medical decisions or real patient data. |
+
+**Explore the repository:** [Research report](Final_Report.md) · [Training and evaluation code](src/) · [Tests](tests/) · [Documentation](docs/)
+
+> Documentation and source manifest review only. Existing test results and deployment links are historical evidence; no new runtime verification or production promotion is implied.
 
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
@@ -36,7 +44,6 @@ tooling.
 
 ```text
 Repository : https://github.com/sumer52/Heart_Failure_Readmission_Project
-Visibility : private
 License    : none declared — research/demonstration use only
 ```
 
