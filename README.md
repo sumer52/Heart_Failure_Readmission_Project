@@ -1,5 +1,14 @@
 # Heart Failure 30-Day Readmission Prediction
 
+## Portfolio overview and current scope
+
+[Project case study](https://sumer-ai-engineering-lab.vercel.app/projects/heart/) · [Developer portfolio](https://sumer-ai-engineering-lab.vercel.app/)
+
+**Documented stack:** Python, scikit-learn, CatBoost, FastAPI, Streamlit, DVC, MLflow.
+
+**Status:** Research only; no verified active model artifact in the public dashboard audit. Never use for clinical decisions. This documentation refresh does not constitute a new deployment or fresh end-to-end validation.
+
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-F7931E?logo=scikitlearn&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-service-009688?logo=fastapi&logoColor=white)
