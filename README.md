@@ -2,7 +2,7 @@
 
 A reproducible educational ML study of 30-day heart-failure readmission prediction, with model comparison, interpretable outputs, an API and a research dashboard.
 
-[Project case study](https://sumer-ai-engineering-lab.vercel.app/projects/heart/) · [Developer portfolio](https://sumer-ai-engineering-lab.vercel.app/)
+[Hosted research dashboard](https://appapppy-h9epgqwgkhczxgz4ckrujk.streamlit.app/) · [Project case study](https://sumer-ai-engineering-lab.vercel.app/projects/heart/) · [Developer portfolio](https://sumer-ai-engineering-lab.vercel.app/)
 
 ## Project snapshot
 
@@ -10,7 +10,7 @@ A reproducible educational ML study of 30-day heart-failure readmission predicti
 | --- | --- |
 | **Engineering focus** | Leakage-aware feature eligibility, model selection, calibration, robustness checks, explainability and experiment tracking. |
 | **Technology stack** | Python, scikit-learn, CatBoost, FastAPI, Streamlit, DVC, MLflow. |
-| **Current scope** | Research only. The dataset provenance and clinical validity are not established; no real-world medical decisions or real patient data. |
+| **Current scope** | Research only. The dataset provenance and clinical validity are not established. The public research dashboard is not a verified live prediction service; no real-world medical decisions or real patient data. |
 
 **Explore the repository:** [Research report](Final_Report.md) · [Training and evaluation code](src/) · [Tests](tests/) · [Documentation](docs/)
 
